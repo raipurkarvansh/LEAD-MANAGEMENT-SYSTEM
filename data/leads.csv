@@ -1,0 +1,17 @@
+LeadID,Name,Phone,Email,City,Budget,Car,Source,Status,Salesperson,CreatedDate,LastContact,FollowUpDate,LeadScore,Notes
+101,Rahul Sharma,9876543210,rahul.sharma@gmail.com,Delhi,1200000,Creta,Facebook,Contacted,Amit,2024-03-12,2026-03-13,2026-03-12,85,Customer interested in SUV
+102,Neha Gupta,8765432109,neha.gupta@gmail.com,Mumbai,800000,Nexon,Website,Contacted,Neha,2024-03-12,2024-03-13,2024-03-15,75,Budget: 8-10 lakh
+103,Arjun Patel,7654321098,arjun.patel@gmail.com,Bangalore,1500000,Seltos,Google Ads,Interested,Neha,2024-03-11,2024-03-13,2024-03-16,90,Test drive requested this weekend
+104,Priya Singh,6543210987,priya.singh@gmail.com,Pune,1000000,Venue,Offline Event,Test Drive Scheduled,Amit,2024-03-10,2024-03-14,2024-03-17,88,Test drive on Saturday
+105,Vikram Reddy,5432109876,vikram.reddy@gmail.com,Hyderabad,2000000,Fortuner,Twitter Ads,Negotiation,Rahul,2024-03-09,2024-03-14,2024-03-18,95,Ready to close deal
+106,Anjali Mehta,4321098765,anjali.mehta@gmail.com,Chennai,900000,Swift,Facebook,Closed Won,Neha,2024-03-08,2024-03-13,,100,Deal closed - paid advance
+107,Karan Verma,3210987654,karan.verma@gmail.com,Kolkata,700000,Alto,Website,Closed Lost,Amit,2024-03-07,2024-03-12,,30,Customer bought from competitor
+108,Sneha Joshi,2109876543,sneha.joshi@gmail.com,Ahmedabad,1300000,Creta,Google Ads,New,Rahul,2024-03-14,,2024-03-16,70,
+109,Rohan Kumar,1098765432,rohan.kumar@gmail.com,Jaipur,1100000,Seltos,Facebook,Contacted,Neha,2024-03-13,2024-03-14,2024-03-17,65,Interested in white color
+110,Divya Nair,9988776655,divya.nair@gmail.com,Kochi,850000,Nexon,Offline Event,Interested,Amit,2024-03-12,2024-03-14,2024-03-18,80,Budget flexible
+111,Aditya Rao,8877665544,aditya.rao@gmail.com,Visakhapatnam,1800000,Compass,Twitter Ads,New,Rahul,2024-03-14,,2024-03-16,60,
+112,Pooja Desai,7766554433,pooja.desai@gmail.com,Surat,950000,Venue,Website,Contacted,Neha,2024-03-13,2024-03-14,2024-03-17,72,Looking for automatic transmission
+113,Manish Agarwal,6655443322,manish.agarwal@gmail.com,Lucknow,1400000,Creta,Facebook,Interested,Amit,2024-03-11,2024-03-13,2024-03-16,82,Wants diesel variant
+114,Kavya Iyer,5544332211,kavya.iyer@gmail.com,Coimbatore,1600000,Seltos,Google Ads,Test Drive Scheduled,Rahul,2024-03-10,2024-03-13,2024-03-17,87,Test drive on Sunday
+115,Sanjay Malhotra,4433221100,sanjay.malhotra@gmail.com,Chandigarh,2200000,Fortuner,Offline Event,Negotiation,Neha,2024-03-09,2024-03-14,2024-03-18,92,Negotiating on accessories
+116,vipul,8403759475,vipul@.com,Nagpur,250000,Nexon,Offline Event,New,Amit,2026-03-12,,2026-03-12,50,
